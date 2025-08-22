@@ -12,7 +12,7 @@ I'm transitioning from a clinical background into data analytics, with a focus o
 - Communicate insights clearly to technical and non-technical audiences
 
 ## 📁 Featured Project
-### [UCI Heart Disease Dashboard](https://github.com/oabaradoreen-ukda/uci-heart-disease-dashboard)
+### [UCI Heart Disease Dashboard](https://github.com/oabaradoreen-ukda/uci-heart-disease)
 A multi-stage Excel dashboard analyzing heart disease risk and demographic targeting using real-world clinical data.
 
 ## 🛠️ Tools & Skills
