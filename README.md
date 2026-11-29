@@ -2,7 +2,7 @@
 Welcome to my GitHub portfolio - data analytics, data storytelling and dashboards.
 
 # Hi, I'm Doreen 👋  
-Junior Data Analyst | Excel • SQL • Python • Power BI
+Junior Data Analyst | Excel • SQL • Python • Power BI / Looker
 
 I transitioned from a clinical background into data analytics, with a focus on service improvement, dashboard design, and stakeholder reporting.
 
